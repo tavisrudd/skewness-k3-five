@@ -1,5 +1,5 @@
 {
-  "content_sha256": "d04291bff6afeccb8fc66f61df211f3887e61033e002113e014d6a487d6ac0a4",
+  "content_sha256": "e5f7c959698c3e677d8cbdd3a5b94646aec48470a77c5d6010916e0bea1463e1",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "10a2d3a2327d93c93112de37ea244529cc2535b63500d300cd52747ae1234352",
+      "sha256": "3c08b345a6af051f02e082585811d56244f8f6ccc8077d2ded1dafa6817bf2d9",
       "source_blob": null
     },
     {
@@ -200,22 +200,22 @@
       "source_blob": "c09ced43817ca6c075321d369ff9d779f4209e45"
     },
     {
-      "bytes": 714499,
+      "bytes": 714476,
       "mode": "100644",
       "path": "visual_proof/five.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "e8b20a6e85534b4a3b26b460684c4ca88667e198f4a0ad544cc9d2c3a1938ee3",
-      "source_blob": "ef27258f1485307d5c489f998dbeebc8847eabe8"
+      "sha256": "60ad5bf3fda77b5936862f6f22a76042a9594582063680fc6d03377c06a19b3c",
+      "source_blob": "1856296013ccf816b33018819fc64671bb8ba9f1"
     },
     {
-      "bytes": 26320,
+      "bytes": 26354,
       "mode": "100644",
       "path": "visual_proof/five.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "83fc141da78da26f7bc7d0776a790c8c5c0c90f78c49c2b8b870b37ed5284710",
-      "source_blob": "1ad2ff055855679332b5ca5e6f100db1de12cf6c"
+      "sha256": "8162f99709d0e7dd3329e8882581cd89262da50598665098ecc3a9263e3aae1c",
+      "source_blob": "0e232c5192d377dcfb247db2aafa85c30153a613"
     },
     {
       "bytes": 159456,
@@ -263,13 +263,13 @@
       "source_blob": "a18a275c698a3d85e16d56ccf6142bd7095f0a67"
     },
     {
-      "bytes": 299121,
+      "bytes": 301099,
       "mode": "100644",
       "path": "visual_proof/pages/page-6.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "f8419c7c22498a6ea3fb0783f37f70b6117acb9ce6ace16780aabbf58a5f63ec",
-      "source_blob": "4dca2aa1b9efa63ebf5c08487defc13f8da5565a"
+      "sha256": "5e92b6e374f510081f9d0d8cbe934a10a27df1e0859b2396783695f33f55c347",
+      "source_blob": "a7208a20ac056919138f2b941cb7d9f9e3685c00"
     },
     {
       "bytes": 315334,
@@ -290,13 +290,13 @@
       "source_blob": "654dcb8f6f028c73aebd2fbc05fef821532f0ca1"
     },
     {
-      "bytes": 279749,
+      "bytes": 281229,
       "mode": "100644",
       "path": "visual_proof/pages/page-9.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "5b5158f4ec56daf98b566f08abaa91115ab477e3372a76750d780a5195a1e617",
-      "source_blob": "0212a4fe0d35954ab19b0d33e82fc907f750495f"
+      "sha256": "76bc95b81d300c51834d139c2b0cfc030f82dc1e0e0b563ba7d753cbc0711440",
+      "source_blob": "8cfb1920ea3ef08ba8e9ec11869e7b35aec1c13f"
     }
   ],
   "github": "tavisrudd/skewness-k3-five",
