@@ -1,4 +1,4 @@
-\section{Two markings and one rational number}\label{sec:comparison}
+\section{Two markings and one rational number}\label{sec:comparison}\ReaderPartOf{thm:d5}\ReaderFocus{prop:rational}\ReaderPlate{5}
 
 The same vector length picks out the real period on \(Y\) and both specializations.
 
@@ -41,7 +41,7 @@ positive series and logarithmic divergence at 1. Hence the two
 modularly equivalent arguments \(\ii\sqrt2,\ii/\sqrt2\) occur at
 \(\xi_-,\xi_+\), respectively.
 
-\subsection{The scalar of an isomorphism}
+\subsection{The scalar of an isomorphism}\label{sub:scalar}\ReaderPlate{6}
 
 For these two parameters the vectors in the table are read directly
 from \eqref{eq:marked-form}. In each row \(v\) is algebraic by the
@@ -105,7 +105,7 @@ acts only on algebraic data. No transport of a period by a field
 automorphism is needed.
 \end{proof}
 
-\section{A denominator from one chart at each prime}\label{sec:local}
+\section{A denominator from one chart at each prime}\label{sec:local}\ReaderPartOf{thm:d5}\ReaderFocus{prop:denom}\ReaderPlate{7}
 
 We have no equations for \(f_-\). We do know the equation satisfied
 by the coordinates pulled back from \(Y\). At a valuation where the
@@ -130,12 +130,12 @@ are units at 2. Thus
 \]
 Extend the valuation to the generic point of the special fibre
 of \eqref{eq:flex}, using the written coordinates at odd primes.
-At 2 use \(\tilde x=4x,\tilde y=8y\), so
+\ReaderScope{passage:source-chart}{Coordinates at two}At 2 use \(\tilde x=4x,\tilde y=8y\), so
 \[
        \tilde y^2+2t\tilde x\tilde y+
        8\beta_-t^2(t-1)^2\tilde y=\tilde x^3 .
 \]
-In both cases the discriminant remains nonzero as a function of \(t\)
+\ReaderScopeEnd{}In both cases the discriminant remains nonzero as a function of \(t\)
 in the residue field. The reduced generic elliptic curve is smooth
 and geometrically integral. The last partial derivative of the
 equation is a unit at its generic point, even at 2. Thus the other
@@ -265,3 +265,4 @@ gives \(d_5=\sqrt2 H^2/(24\pi^3)\).
 The reflection formula and
 \(\sin(\pi/8)\sin(3\pi/8)=\sqrt2/4\) give the Gamma quotient.
 \end{proof}
+\proves{thm:d5}\uses{lem:separation,prop:denom,lem:normalization}

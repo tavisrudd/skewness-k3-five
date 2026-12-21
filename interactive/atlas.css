@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; }
+body { margin: 0; background: var(--paper, Canvas); color: var(--ink, CanvasText); }
+main { max-width: 42em; padding: 1rem; margin: auto; }
+h1 { font-size: 1.25rem; margin: 0; }
+svg { display: block; width: min(100%, 28rem); }
+.axis { fill: none; stroke: currentColor; }
+.interval { fill: none; stroke: var(--blue, currentColor); stroke-width: 4; }
+.endpoint { fill: var(--paper, Canvas); stroke: var(--blue, currentColor); stroke-width: 2; }
+svg text { fill: currentColor; text-anchor: middle; }
+#pointer { fill: currentColor; }
+fieldset { display: flex; flex-wrap: wrap; gap: .75em; }
+label { cursor: pointer; padding: .2em; }
+output { display: block; font-weight: 600; }
+body.embed h1 { display: none; }

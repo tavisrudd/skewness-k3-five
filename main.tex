@@ -22,6 +22,7 @@
 \DeclareMathOperator{\Res}{Res}
 \DeclareMathOperator{\NS}{NS}
 \newcommand{\evidence}[1]{\ignorespaces}
+\input{reader-annotations}
 \DeclareMathOperator{\Tr}{Tr}
 \DeclareMathOperator{\AGM}{AGM}
 \newcommand{\lat}[1]{\langle #1\rangle}
@@ -44,7 +45,7 @@ of squared periods. A short rational enclosure then singles out
 the value.
 \end{abstract}
 
-\section{The central density}
+\section{The central density}\label{sec:central-density}\ReaderFocus{thm:d5}\ReaderCites{Lawford,Six}\ReaderPlate{1}
 
 How often do five normal observations have nearly zero skewness?
 Write \(m_j=\frac15\sum_{i=1}^5(X_i-\bar X)^j\) and
@@ -60,7 +61,7 @@ positive variance. The density of \(g_1\) at zero is
 \end{equation}
 where \(K(k)=\int_0^{\pi/2}(1-k^2\sin^2\theta)^{-1/2}\,\dd\theta\)
 uses the modulus. Thus \(\Pr(|g_1|\le h)=2d_5h+o(h)\) as \(h\downarrow0\).
-\end{theorem}
+\end{theorem}\ReaderPlate{8}\ReaderInteractive{separation}
 
 The statistic depends only on the direction of the centered sample.
 At zero the directions form the real locus of a K3 surface. Each

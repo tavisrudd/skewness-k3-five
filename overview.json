@@ -1,0 +1,18 @@
+{
+  "context": "How often do five independent observations from the same nondegenerate normal law have nearly zero unadjusted skewness? Lawford gives the joint density of skewness and kurtosis as an elliptic integral. This paper finds the exact height of the marginal density at zero as a normalized K3 period.",
+  "figure": {
+    "title": "One integer fits the enclosure",
+    "text": "Compare the exact rational endpoints from [the chamber enclosure](result:lem:separation) with the integers allowed by [the denominator bound](result:prop:denom). Only 8 can equal \\(8(T/T_*)^2\\)."
+  },
+  "results": [
+    ["thm:d5", "The exact central height for five independent normal observations."],
+    ["lem:normalization", "The density in terms of one ordering of the residuals."],
+    ["prop:denom", "The squared period ratio has denominator dividing eight."],
+    ["lem:separation", "Fifteen interval samples suffice to select the ratio."]
+  ],
+  "matters": [
+    "For a small tolerance \\(h\\), the chance of seeing \\(|g_1|\\le h\\) is \\(2d_5h+o(h)\\). The theorem gives the coefficient exactly. An isomorphism of the complex surfaces by itself leaves the absolute scale undetermined."
+  ],
+  "guides": [{"pdf": "visual_proof/five.pdf", "text": "Visual companion"}],
+  "related": [{"paper": "skewness-k3", "relation": "The companion paper finds the central height for six observations, where zero is a critical value."}]
+}

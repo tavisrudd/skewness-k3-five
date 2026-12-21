@@ -1,0 +1,947 @@
+% sec:central-density
+\ReaderSymbol{sec:central-density}{X_i}
+  {Observation}{Real random variable}
+  {The observation with index $i$ among five independent observations from the same normal law of positive variance.}
+  {}
+  {sec:central-density}
+\ReaderAlias{sec:central-density}{X_i}{X_1,X_5,X_j}
+\ReaderSymbol{sec:central-density}{\bar X}
+  {Sample mean}{Statistic}
+  {The arithmetic mean of the five observations.}
+  {}
+  {sec:central-density}
+\ReaderSymbol{sec:central-density}{m_j}
+  {Central sample moment}{Statistic}
+  {$m_j=\frac15\sum_{i=1}^5(X_i-\bar X)^j$.}
+  {}
+  {sec:central-density}
+\ReaderAlias{sec:central-density}{m_j}{m_3}
+\ReaderSymbol{sec:central-density}{g_1}
+  {Unadjusted sample skewness}{Dimensionless statistic}
+  {$g_1=m_3/m_2^{3/2}$.}
+  {}
+  {sec:central-density}
+\ReaderSymbol{sec:central-density}{h}
+  {Tolerance}{Positive real number}
+  {The half-width in the event $|g_1|\le h$. The asymptotic formula takes $h$ to zero.}
+  {}
+  {sec:central-density}
+\ReaderSymbol{sec:central-density}{d_5}
+  {Central density}{Positive real number}
+  {The value at zero of the continuous density of $g_1$.}
+  {}
+  {sec:central-density}
+\ReaderSymbol{sec:central-density}{k}
+  {Elliptic modulus}{Real number}
+  {$k=\sqrt2-1$ in the formula for $d_5$.}
+  {}
+  {sec:central-density}
+\ReaderSymbol{sec:central-density}{K}
+  {Complete elliptic integral}{Function}
+  {$K(k)=\int_0^{\pi/2}(1-k^2\sin^2\theta)^{-1/2}\,\dd\theta$, with modulus $k$.}
+  {}
+  {sec:central-density}
+\ReaderSymbol{sec:central-density}{T}
+  {Chamber integral}{Positive real number}
+  {The integral contributed by one ordering of the centered normalized residuals. It gives $d_5=20T/\pi^2$.}
+  {}
+  {sec:central-density}
+\ReaderSymbol{sec:central-density}{T_*}
+  {Elliptic target}{Positive real number}
+  {$T_*=4kK(k)^2/15$. The proof compares $T$ to $T_*$.}
+  {}
+  {sec:central-density}
+\ReaderSymbol{sec:central-density}{\Gamma}
+  {Gamma function}{Special function}
+  {The function in the Gamma quotient for the central density.}
+  {}
+  {sec:central-density}
+
+% sec:chamber
+\ReaderSymbol{sec:chamber}{x_i}
+  {Normalized residual}{Real coordinate}
+  {$(X_i-\bar X)/(\sum_j(X_j-\bar X)^2)^{1/2}$ on the unit sphere.}
+  {}
+  {sec:chamber}
+\ReaderAlias{sec:chamber}{x_i}{x_j,x_1,x_5}
+\ReaderSymbol{sec:chamber}{p_j}
+  {Power sum}{Polynomial}
+  {$p_j=\sum_i x_i^j$.}
+  {}
+  {sec:chamber}
+\ReaderAlias{sec:chamber}{p_j}{p_1,p_2,p_3}
+\ReaderSymbol{sec:chamber}{X}
+  {Residual surface}{Projective surface}
+  {The surface $p_1=0$, $p_2=w^2$, $p_3=0$ in projective five-space.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{M}
+  {Real locus}{Real surface}
+  {The real locus of $X$, in the chart $w=1$.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{w}
+  {Homogenizing variable}{Projective coordinate}
+  {The coordinate that makes $p_2=w^2$ homogeneous.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{b}
+  {Fourth elementary symmetric function}{Chamber coordinate}
+  {The fourth elementary symmetric function of the five normalized residuals.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{c}
+  {Fifth elementary symmetric function}{Chamber coordinate}
+  {The fifth elementary symmetric function of the five normalized residuals.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{g}
+  {Odd quintic}{Polynomial}
+  {$g(L)=L^5-L^3/2+bL$. The five residuals are roots of $g(L)-c$.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{L}
+  {Polynomial variable}{Real variable}
+  {The indeterminate of the quintic for the residuals.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{V}
+  {Vandermonde product}{Polynomial}
+  {$V=\prod_{i<j}(x_i-x_j)$.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{u}
+  {Rescaled chamber coordinate}{Coordinate}
+  {$u=4b$.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{A}
+  {Discriminant coefficient}{Polynomial in $u$}
+  {$A=-(500u^2-225u+27)/8$.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{B}
+  {Discriminant coefficient}{Polynomial in $u$}
+  {$B=3125u^3(u-1/4)^2/4$.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{\Delta}
+  {Discriminant}{Polynomial}
+  {The squared Vandermonde product $V^2$ in the residuals.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{C_-}
+  {Smaller discriminant root}{Real number}
+  {The smaller root of the discriminant equation in $C=c^2$. It sets the chamber bound.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{C_+}
+  {Larger discriminant root}{Real number}
+  {The larger root of the discriminant equation in $C=c^2$.}
+  {}
+  {sec:chamber}
+\ReaderSymbol{sec:chamber}{C}
+  {Squared coordinate}{Real number}
+  {$C=c^2$.}
+  {}
+  {sec:chamber}
+
+% sec:quotient
+\ReaderSymbol{sec:quotient}{Y}
+  {Quotient surface}{K3 surface}
+  {The smooth relatively minimal projective surface with model $y^2=x(x^2+Ax+B)$.}
+  {}
+  {sec:quotient}
+\ReaderSymbol{sec:quotient}{C}
+  {Even invariant}{Quotient coordinate}
+  {$C=c^2$.}
+  {}
+  {sec:quotient}
+\ReaderSymbol{sec:quotient}{y_0}
+  {Twisted invariant}{Quotient coordinate}
+  {$y_0=cV$.}
+  {}
+  {sec:quotient}
+\ReaderSymbol{sec:quotient}{x}
+  {Scaled invariant}{Elliptic coordinate}
+  {$x=3125C$.}
+  {}
+  {sec:quotient}
+\ReaderSymbol{sec:quotient}{y}
+  {Scaled invariant}{Elliptic coordinate}
+  {$y=3125y_0$.}
+  {}
+  {sec:quotient}
+\ReaderSymbol{sec:quotient}{\pi}
+  {Quotient map}{Rational map}
+  {The degree-120 map from the residual surface to the quotient by the twisted action.}
+  {}
+  {sec:quotient}
+\ReaderSymbol{sec:quotient}{\omega_Y}
+  {Quotient differential}{Holomorphic two-form}
+  {$\dd u\wedge\dd x/(4y)$ on $Y$.}
+  {}
+  {sec:quotient}
+\ReaderSymbol{sec:quotient}{\Tr}
+  {Transcendental lattice}{Integral lattice}
+  {The orthogonal complement of $\NS(Y)$ in integral cohomology.}
+  {}
+  {sec:quotient}
+\ReaderSymbol{sec:quotient}{\NS}
+  {Néron–Severi lattice}{Integral lattice}
+  {The divisor-class lattice of the smooth projective surface.}
+  {}
+  {sec:quotient}
+
+% sec:comparison
+\ReaderSymbol{sec:comparison}{R}
+  {Squared period ratio}{Positive rational number}
+  {$R=(T/T_*)^2=\rho_-^2/b_-=\rho_+^2/b_+$.}
+  {}
+  {sec:comparison}
+\ReaderSymbol{sec:comparison}{\rho_\pm}
+  {Differential comparison scalars}{Algebraic numbers}
+  {The pullbacks satisfy $f_\pm^*\omega_Y=\rho_\pm\Omega_\pm$.}
+  {}
+  {sec:comparison}
+\ReaderAlias{sec:comparison}{\rho_\pm}{\rho_-,\rho_+}
+\ReaderSymbol{sec:comparison}{b_\pm}
+  {Algebraic comparison factors}{Algebraic numbers}
+  {$b_\pm=(29\pm6\sqrt6)/62500$.}
+  {}
+  {sec:comparison}
+\ReaderAlias{sec:comparison}{b_\pm}{b_-,b_+}
+
+% sec:enclosure
+\ReaderSymbol{sec:enclosure}{b_0}
+  {Switching point}{Rational number}
+  {$b_0=1/20$.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{q}
+  {Negated coefficient}{Polynomial in $b$}
+  {$q=-A$.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{s}
+  {Discriminant separation}{Nonnegative real function}
+  {$s=|1-20b|(9-80b)^{3/2}/8$. It satisfies $6250C_\pm=q\pm s$.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{f}
+  {Integrated chamber integrand}{Function of $b$}
+  {The integrand after carrying out the integral in $c$.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{\AGM}
+  {Arithmetic–geometric mean}{Function}
+  {The common limit of the iterated arithmetic and geometric means of two positive inputs.}
+  {}
+  {sec:enclosure}
+\ReaderUse{sec:chamber}{sec:central-density}{X_i}
+\ReaderUse{sec:chamber}{sec:central-density}{\bar X}
+\ReaderUse{sec:chamber}{sec:central-density}{g_1}
+\ReaderUse{sec:chamber}{sec:central-density}{T}
+\ReaderUse{sec:chamber}{sec:central-density}{d_5}
+\ReaderUse{sec:quotient}{sec:central-density}{T}
+\ReaderUse{sec:quotient}{sec:chamber}{A}
+\ReaderUse{sec:quotient}{sec:chamber}{B}
+\ReaderUse{sec:quotient}{sec:chamber}{b}
+\ReaderUse{sec:quotient}{sec:chamber}{c}
+\ReaderUse{sec:quotient}{sec:chamber}{u}
+\ReaderUse{sec:quotient}{sec:chamber}{M}
+\ReaderUse{sec:quotient}{sec:chamber}{V}
+\ReaderUse{sec:comparison}{sec:central-density}{T}
+\ReaderUse{sec:comparison}{sec:central-density}{T_*}
+\ReaderUse{sec:comparison}{sec:central-density}{k}
+\ReaderUse{sec:comparison}{sec:central-density}{K}
+\ReaderUse{sec:comparison}{sec:quotient}{Y}
+\ReaderUse{sec:comparison}{sec:quotient}{\omega_Y}
+\ReaderUse{sec:local}{sec:comparison}{R}
+\ReaderUse{sec:local}{sec:comparison}{\rho_\pm}
+\ReaderUse{sec:local}{sec:central-density}{T}
+\ReaderUse{sec:local}{sec:central-density}{T_*}
+\ReaderUse{sec:local}{sec:central-density}{K}
+\ReaderUse{sec:local}{sec:central-density}{k}
+\ReaderUse{sec:local}{sec:central-density}{d_5}
+\ReaderUse{sec:local}{sec:central-density}{\Gamma}
+\ReaderUse{sec:local}{sec:quotient}{Y}
+\ReaderUse{sec:local}{sec:quotient}{\omega_Y}
+\ReaderUse{sec:enclosure}{sec:central-density}{T}
+\ReaderUse{sec:enclosure}{sec:central-density}{T_*}
+\ReaderUse{sec:enclosure}{sec:central-density}{K}
+\ReaderUse{sec:enclosure}{sec:central-density}{k}
+\ReaderUse{sec:enclosure}{sec:chamber}{A}
+\ReaderUse{sec:enclosure}{sec:chamber}{b}
+\ReaderUse{sec:enclosure}{sec:chamber}{c}
+\ReaderUse{sec:enclosure}{sec:chamber}{C_-}
+\ReaderSymbol{sec:enclosure}{C_\pm}
+  {Discriminant roots}{Two real numbers}
+  {The two roots in $C=c^2$, with $6250C_\pm=q\pm s$.}
+  {}{sec:enclosure}
+\ReaderUse{paper-start}{sec:central-density}{\Gamma}
+
+% sec:mark
+\ReaderSymbol{sec:mark}{E_\beta}
+  {Elliptic model}{Elliptic K3 surface}
+  {The model $y^2+txy+a_3y=x^3$ with $a_3=\beta t^2(t-1)^2$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{t}
+  {Elliptic base}{Coordinate}
+  {The base coordinate of the elliptic fibration.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{x}
+  {Elliptic fibre coordinate}{Coordinate}
+  {The fibre variable on the right of the Weierstrass equation for $E_\beta$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{y}
+  {Elliptic fibre coordinate}{Coordinate}
+  {The second fibre variable of $E_\beta$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{a_3}
+  {Weierstrass coefficient}{Polynomial}
+  {$a_3=\beta t^2(t-1)^2$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{\beta}
+  {Family parameter}{Complex parameter}
+  {Initially real with $-1/108<\beta<0$. The family is continued along the complex loop in $z=-108\beta$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{z}
+  {Hypergeometric parameter}{Complex parameter}
+  {$z=-108\beta$. It starts in $(0,1)$ and traces a complex loop around 1 during continuation.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{\Omega}
+  {Holomorphic form}{Two-form}
+  {$\dd t\wedge\dd x/(2y+tx+a_3)$ on $E_\beta$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{L}
+  {Orthogonal complement}{Integral lattice}
+  {The complement of the primitive algebraic lattice $M_3$. It has signature $(2,1)$ and absolute determinant 6.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{M_3}
+  {Algebraic lattice}{Integral lattice}
+  {The lattice obtained by adjoining the order-three section to the trivial lattice.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{F}
+  {Hypergeometric function}{Function}
+  {$F(v)={}_2F_1(1/3,2/3;1;v)$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{\xi}
+  {Hypergeometric argument}{Real number}
+  {$\xi=(1-\sqrt{1-z})/2$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{\tau}
+  {Period parameter}{Complex number}
+  {$\tau=\ii F(1-\xi)/(\sqrt3 F(\xi))$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{\delta}
+  {Torus cycle}{Integral class}
+  {The torus class in the basis of $L$; $\delta^2=0$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{\delta'}
+  {Second isotropic basis class}{Integral class}
+  {It pairs to one with $\delta$ and has square zero.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{\gamma}
+  {Orthogonal basis class}{Integral class}
+  {The class of square 6 orthogonal to $\delta$ and $\delta'$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{P}
+  {Torus period}{Complex number}
+  {$P=(2\pi\ii)^2F(\xi)^2$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{\lambda}
+  {Local cubic coefficient}{Function of $t$}
+  {$\lambda=\beta(t-1)^2/t$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{X}
+  {Rescaled fibre coordinate}{Coordinate}
+  {$X=x/t^2$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{Y'}
+  {Rescaled fibre coordinate}{Coordinate}
+  {$Y'=y/t^3$.}
+  {}
+  {sec:mark}
+\ReaderSymbol{sec:mark}{W}
+  {Double cover coordinate}{Coordinate}
+  {$W=2Y'+X+\lambda$. Its square is $(X+\lambda)^2+4X^3$.}
+  {}
+  {sec:mark}
+
+% sec:local
+\ReaderSymbol{sec:local}{\ell}
+  {Rational prime}{Prime number}
+  {The prime below the chosen place. Normalize the valuation by $v(\ell)=1$.}
+  {}
+  {sec:local}
+\ReaderSymbol{sec:local}{v}
+  {Normalized valuation}{Valuation}
+  {The valuation extended to the generic point of the special fibre. On a differential it means the minimum coefficient valuation in the chosen basis.}
+  {}
+  {sec:local}
+\ReaderSymbol{sec:local}{e}
+  {Valuation of two}{Real number}
+  {$e=v(2)$.}
+  {}
+  {sec:local}
+\ReaderSymbol{sec:local}{\tilde x}
+  {Rescaled source coordinate}{Coordinate}
+  {The source coordinate $\tilde x=4x$ in the chart at 2.}
+  {}
+  {sec:local}
+\ReaderSymbol{passage:source-chart}{\tilde y}
+  {Rescaled source coordinate}{Coordinate}
+  {The source coordinate $\tilde y=8y$ in the chart at 2.}
+  {}
+  {sec:local}
+\ReaderSymbol{sec:local}{\Omega_-}
+  {Source differential}{Two-form}
+  {The form on the minus elliptic model. Its valuation is zero at odd primes and one at two in the chosen charts.}
+  {}
+  {sec:local}
+\ReaderSymbol{sec:local}{A'}
+  {Target cubic coefficient}{Rational function}
+  {The coefficient of $x^2$ in $G(x)$ for Lemma~\ref{lem:local}.}
+  {}
+  {sec:local}
+\ReaderSymbol{sec:local}{B'}
+  {Target cubic coefficient}{Rational function}
+  {The coefficient of $x$ in $G(x)$ for Lemma~\ref{lem:local}.}
+  {}
+  {sec:local}
+
+% sec:enclosure
+\ReaderSymbol{sec:enclosure}{x}
+  {Transformed integration variable}{Real coordinate}
+  {The variable on $[0,1]$ used for both sides of the switch at $b_0$.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{J}
+  {Transformed chamber integrand}{Function}
+  {$J(x)=f(b_0-x/20)/20+f(b_0+x/80)/80$.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{h}
+  {Distance from the switch}{Positive real number}
+  {$h=|b-b_0|$ in the argument for convexity.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{H}
+  {Angular denominator}{Function}
+  {The angular integrand is proportional to $H^{-1/2}$, where $H=Cq+(2-C)s$.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{C}
+  {Angular coefficient}{Real number}
+  {$C=\cos^2\theta$ in the derivative estimates.}
+  {}
+  {sec:enclosure}
+\ReaderSymbol{sec:enclosure}{r}
+  {Square-root variable}{Positive real number}
+  {$r=\sqrt{5\pm80h}$ in the formula for the second derivative of $s$.}
+  {}
+  {sec:enclosure}
+
+% Additional local notation in sec:central-density
+\ReaderSymbol{sec:central-density}{\pi}
+  {Circle constant}{}
+  {Ratio of circumference to diameter.}
+  {}{sec:central-density}
+\ReaderSymbol{sec:central-density}{\theta}
+  {Integration angle}{}
+  {The angle in the integral defining $K(k)$.}
+  {}{sec:central-density}
+\ReaderSymbol{sec:central-density}{o}
+  {Little o}{}
+  {The error $o(h)$ divided by $h$ tends to zero as $h\downarrow0$.}
+  {}{sec:central-density}
+\ReaderSymbol{sec:central-density}{\Z}
+  {Integers}{}
+  {The ring of rational integers.}
+  {}{sec:central-density}
+\ReaderSymbol{sec:central-density}{i}
+  {Observation index}{}
+  {Ranges from 1 to 5.}
+  {}{sec:central-density}
+\ReaderSymbol{sec:central-density}{j}
+  {Moment index}{}
+  {The order of the central sample moment.}
+  {}{sec:central-density}
+\ReaderSymbol{sec:central-density}{m_2}
+  {Second central sample moment}{}
+  {The mean squared deviation from the sample mean.}
+  {}{sec:central-density}
+
+% Additional local notation in sec:chamber
+\ReaderSymbol{sec:chamber}{a}
+  {Smaller positive critical point}{}
+  {$a$ is the smaller positive zero of the derivative of $g$.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{d}
+  {Larger positive critical point}{}
+  {$d$ is the larger positive zero of the derivative of $g$.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{v}
+  {Critical point variable}{}
+  {A zero of the derivative of the quintic $g$.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{x}
+  {Residual direction}{}
+  {The vector of normalized centered residuals on the unit sphere.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{i}
+  {Residual index}{}
+  {Ranges over the five residuals.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{j}
+  {Summation or power index}{}
+  {Indexes a residual in the defining sum for the norm, and the power in the power sum.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{\mathcal P}
+  {Chamber}{}
+  {The chamber $\mathcal P$ parametrized by $b,c$ for one ordering.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{\eta}
+  {Residual two-form}{}
+  {$\dd b\wedge\dd c/V$. Its oriented period over the real locus is $120T$.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{\delta}
+  {Dirac delta}{}
+  {Used in the displayed coarea integrals.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{\omega}
+  {Two-form in the norm identity}{}
+  {The form whose period plane and squared norm enter the identity.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{m}
+  {Real cohomology class}{}
+  {A class in the real period plane of the two-form.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{\Re}
+  {Real part}{}
+  {The real part of the complex form.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{\Im}
+  {Imaginary part}{}
+  {The imaginary part of the complex form.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{\chi}
+  {Euler characteristic}{}
+  {The Euler characteristic of the chamber decomposition of the real locus.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{\C}
+  {Complex numbers}{}
+  {The field of complex numbers.}
+  {}{sec:chamber}
+\ReaderSymbol{sec:chamber}{x_6}
+  {Sixth projective coordinate}{}
+  {The alternate coordinate $x_6=\ii w$.}
+  {}{sec:chamber}
+
+% Additional local notation in sec:quotient
+\ReaderSymbol{sec:quotient}{P_6}
+  {Period on the square-six axis}{}
+  {The period on the basis class of square 6.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{P_{12}}
+  {Period on the square-twelve axis}{}
+  {The real period on the basis class of square 12.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{a'}
+  {First diagonal Gram entry}{}
+  {The first diagonal entry of the reduced binary Gram matrix after dividing the pairing by 3.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{b'}
+  {Off-diagonal Gram entry}{}
+  {The off-diagonal entry after dividing the pairing by 3.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{c'}
+  {Second diagonal Gram entry}{}
+  {The second diagonal entry after dividing the pairing by 3.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{s}
+  {Coordinate at infinity}{}
+  {$s=1/u$ in the chart at infinity.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{c_4}
+  {Weierstrass invariant}{}
+  {$c_4=16(A^2-3B)$ on the quotient model.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{c_6}
+  {Weierstrass invariant}{}
+  {The invariant of weight six, whose order at infinity enters the fibre classification.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{\Delta_{\rm ell}}
+  {Elliptic discriminant}{}
+  {The discriminant of the elliptic fibration.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{I}
+  {Multiplicative fibre type}{}
+  {The subscript denotes the number of components in a Kodaira multiplicative fibre.}
+  {}{sec:quotient}
+\ReaderAlias{sec:quotient}{I}{I_6,I_4,I_2,I_3}
+\ReaderSymbol{sec:quotient}{\chi}
+  {Euler characteristic of the structure sheaf}{}
+  {The holomorphic Euler characteristic $\chi(\mathcal O_Y)=2$.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{\mathcal O_Y}
+  {Structure sheaf}{}
+  {The structure sheaf of the quotient surface.}
+  {}{sec:quotient}
+
+% Additional local notation in sec:mark
+\ReaderSymbol{sec:mark}{n}
+  {Series index}{}
+  {Runs over nonnegative integers in the torus period expansion.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{r}
+  {Torus base radius}{}
+  {The radius of the positively oriented circle in the base coordinate $t$.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{z_0}
+  {Loop entry point}{}
+  {$z_0=1-\epsilon$, the real point where the loop about 1 begins.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{\epsilon}
+  {Loop radius}{}
+  {The radius of the parameter loop about 1.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{S}
+  {Vanishing sphere}{}
+  {The sphere formed by lifting the intervals between the two leftmost roots.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{v}
+  {Hypergeometric input}{}
+  {The input in the definition of $F(v)$.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{c_4}
+  {Weight-four Weierstrass invariant}{}
+  {Its order at zero is 3 in this model.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{c_6}
+  {Weight-six Weierstrass invariant}{}
+  {Its order at zero is 4 in this model.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{\Delta_{\rm ell}}
+  {Elliptic discriminant}{}
+  {The discriminant in the base of the family, with order 8 at zero.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{I}
+  {Multiplicative fibre type}{}
+  {The subscript denotes the number of components in a Kodaira multiplicative fibre.}
+  {}{sec:mark}
+\ReaderAlias{sec:mark}{I}{I_6,I_1}
+
+% Additional local notation in sec:comparison
+\ReaderSymbol{sec:comparison}{\alpha_\pm}
+  {Conjugate scaling quantities}{}
+  {$\alpha_\pm=3\sqrt3\pm\sqrt2$.}
+  {}{sec:comparison}
+\ReaderAlias{sec:comparison}{\alpha_\pm}{\alpha_-,\alpha_+}
+\ReaderSymbol{sec:comparison}{\xi_\pm}
+  {Special arguments}{}
+  {$\xi_\pm=(68\pm27\sqrt6)/500$. The minus argument corresponds to $\tau=\ii\sqrt2$.}
+  {}{sec:comparison}
+\ReaderAlias{sec:comparison}{\xi_\pm}{\xi_-,\xi_+}
+\ReaderSymbol{sec:comparison}{\beta_\pm}
+  {Special family parameters}{}
+  {$\beta_\pm=-\xi_\pm(1-\xi_\pm)/27$.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{a_\pm}
+  {Special hypergeometric values}{}
+  {$a_\pm=F(\xi_\pm)$.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{q}
+  {Modular nome}{}
+  {$q=e^{2\pi\ii\tau}$ for the displayed modular identities.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{j}
+  {Elliptic modular invariant}{}
+  {The modular invariant with value 8000 at $\tau=\ii\sqrt2$.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{m}
+  {Product index}{}
+  {A positive integer indexing the factors of the discriminant product.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{E_4}
+  {Weight-four Eisenstein series}{}
+  {The Eisenstein series with constant term one.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{\Delta_{\rm mod}}
+  {Modular discriminant}{}
+  {$q\prod_{m\ge1}(1-q^m)^{24}$.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{v}
+  {Algebraic vector}{}
+  {The algebraic vector whose orthogonal complement in the marked lattice is the transcendental lattice.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{w}
+  {Square-twelve basis vector}{}
+  {The real-period vector in the basis $\gamma,w$ of the transcendental lattice.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{f_\pm}
+  {Comparison isomorphisms}{}
+  {The isomorphisms from $E_{\beta_\pm}$ to $Y$.}
+  {}{sec:comparison}
+\ReaderAlias{sec:comparison}{f_\pm}{f_-}
+\ReaderSymbol{sec:comparison}{f_\pm^*}
+  {Pullback on forms}{Map on differential forms}
+  {Pullback from $Y$ to the corresponding special elliptic model along $f_\pm$. In the minus case this is $f_-^*$.}
+  {}{sub:scalar}
+\ReaderSymbol{sec:comparison}{\Omega_\pm}
+  {Specialized two-forms}{}
+  {The form $\Omega$ on each of the two special elliptic models.}
+  {}{sec:comparison}
+
+% Additional local notation in sec:enclosure
+\ReaderSymbol{sec:enclosure}{\theta}
+  {Integration angle}{}
+  {The angular variable after substituting for $c$.}
+  {}{sec:enclosure}
+\ReaderSymbol{sec:enclosure}{t}
+  {Tangent coordinate}{}
+  {$t=\tan\theta$ in the endpoint estimate.}
+  {}{sec:enclosure}
+\ReaderSymbol{sec:enclosure}{j}
+  {Dyadic interval index}{}
+  {Indexes the endpoint and midpoint samples.}
+  {}{sec:enclosure}
+\ReaderSymbol{sec:enclosure}{E_j}
+  {Endpoint sample}{}
+  {$E_j=J(2^{-j})$.}
+  {}{sec:enclosure}
+\ReaderSymbol{sec:enclosure}{M_j}
+  {Midpoint sample}{}
+  {$M_j=J(3\cdot2^{-j-1})$.}
+  {}{sec:enclosure}
+\ReaderSymbol{passage:rational-square-root}{a}
+  {Rational numerator}{}
+  {The numerator of the positive rational $a/b$ in the square-root instructions.}
+  {}{sec:enclosure}
+\ReaderSymbol{passage:rational-square-root}{b}
+  {Rational denominator}{Positive integer}
+  {The denominator of the positive rational $a/b$ being bracketed by the square-root instructions.}
+  {}{sec:enclosure}
+\ReaderSymbol{sec:enclosure}{u}
+  {First mean input}{}
+  {The first member of the pair in the arithmetic–geometric mean iteration.}
+  {}{sec:enclosure}
+\ReaderSymbol{sec:enclosure}{v}
+  {Second mean input}{}
+  {The second member of the pair in the arithmetic–geometric mean iteration.}
+  {}{sec:enclosure}
+
+% Additional local notation in sec:local
+\ReaderSymbol{sec:local}{s}
+  {Target base parameter}{}
+  {$s=u$ in the finite chart and $s=1/u$ at infinity for the application of the estimate.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{d}
+  {Derivative lower bound}{}
+  {A bound satisfying $v(\dd s)\ge d$.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{h}
+  {Minimum coefficient valuation}{}
+  {$h=\min(v(A\prime),v(B\prime)/2)$ for the target form estimate.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{m}
+  {Fibre-coordinate valuation}{}
+  {The positive valuation of the target fibre coordinate in the integral case of the local lemma.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{a}
+  {Valuation of the shifted coordinate}{}
+  {$a=v(Q)$ in the double-root case.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{Q}
+  {Shifted target coordinate}{}
+  {$Q=x+C/2$ in the double-root case.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{\zeta}
+  {Lifted simple root}{}
+  {The Hensel lift of the simple root in the residue field.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{C}
+  {Quadratic coefficient}{}
+  {$C$ is the linear coefficient of the monic quadratic remaining after removing the simple root.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{D}
+  {Quadratic constant coefficient}{}
+  {$D$ is the constant coefficient of that quadratic.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{G}
+  {Target cubic}{}
+  {$G(x)=x(x^2+A\prime x+B\prime)$.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{G'}
+  {Derivative of the target cubic}{Polynomial}
+  {The derivative of $G$ with respect to its fibre variable, used when differentiating $y^2=G(x)$.}
+  {}{eq:differentiate}
+\ReaderSymbol{sec:local}{X}
+  {Cubic indeterminate}{}
+  {The formal variable used in the factorization after lifting the simple root.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{\kappa}
+  {Rescaling constant}{}
+  {$v(\kappa)=h/2$ for the rescaling in the local lemma.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{r}
+  {Base valuation}{}
+  {$r=v(s)$ in the chart at infinity.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{l}
+  {Shifted base valuation}{}
+  {$l=v(s-4)$ in the chart at infinity at prime two.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{g}
+  {Local function}{}
+  {The local function whose differential satisfies $v(\dd g)\ge v(g)$.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{H}
+  {Gamma product}{}
+  {$H=\Gamma(1/8)\Gamma(3/8)$ in the final conversion of the elliptic value.}
+  {}{sec:local}
+\ReaderUse{paper-start}{sec:central-density}{\pi}
+\ReaderUse{sec:chamber}{sec:central-density}{\pi}
+\ReaderUse{sec:quotient}{sec:chamber}{\eta}
+\ReaderUse{sec:quotient}{sec:central-density}{\Z}
+\ReaderUse{sec:mark}{sec:quotient}{Y}
+\ReaderUse{sec:mark}{sec:central-density}{\pi}
+\ReaderUse{sec:comparison}{sec:mark}{\xi}
+\ReaderUse{sec:comparison}{sec:mark}{\tau}
+\ReaderUse{sec:comparison}{sec:mark}{F}
+\ReaderUse{sec:comparison}{sec:mark}{\delta}
+\ReaderUse{sec:comparison}{sec:mark}{\delta'}
+\ReaderUse{sec:comparison}{sec:mark}{\gamma}
+\ReaderUse{sec:comparison}{sec:mark}{L}
+\ReaderUse{sec:comparison}{sec:mark}{M_3}
+\ReaderUse{sec:comparison}{sec:mark}{P}
+\ReaderUse{sec:comparison}{sec:central-density}{\pi}
+\ReaderUse{sec:comparison}{sec:chamber}{\C}
+\ReaderUse{sec:local}{sec:central-density}{\pi}
+\ReaderUse{sec:local}{sec:central-density}{\Z}
+\ReaderUse{sec:local}{sec:comparison}{f_\pm}
+\ReaderUse{sec:local}{sec:comparison}{f_\pm^*}
+\ReaderAlias{sec:local}{f_\pm^*}{f_-^*}
+\ReaderUse{sec:local}{sec:comparison}{b_\pm}
+\ReaderUse{sec:local}{sec:mark}{t}
+\ReaderUse{sec:local}{sec:chamber}{A}
+\ReaderUse{sec:local}{sec:chamber}{B}
+\ReaderUse{sec:local}{sec:chamber}{u}
+\ReaderUse{sec:enclosure}{sec:central-density}{\pi}
+
+% Remaining rendered notation in sec:chamber
+\ReaderSymbol{sec:chamber}{\Pj^5_{[x_1:\cdots:x_5:w]}}
+  {Ambient projective space}{}
+  {The five-dimensional projective space with homogeneous coordinates $x_1,\ldots,x_5,w$.}
+  {}{sec:chamber}
+
+% Remaining rendered notation in sec:quotient
+\ReaderSymbol{sec:quotient}{\Pj^1}
+  {Projective base}{}
+  {The projective line that is the base of the elliptic fibration.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{A_5}
+  {Root lattice of type A five}{}
+  {The root lattice from the fibre with six components.}
+  {}{sec:quotient}
+\ReaderSymbol{sec:quotient}{A_2}
+  {Root lattice of type A two}{}
+  {The root lattice from the fibre with three components.}
+  {}{sec:quotient}
+
+% Remaining rendered notation in sec:mark
+\ReaderSymbol{sec:mark}{F_1}
+  {Hypergeometric function notation}{}
+  {The final part of the notation for the function with two numerator parameters and one denominator parameter.}
+  {}{sec:mark}
+\ReaderSymbol{sec:mark}{F_2}
+  {Hypergeometric function notation}{}
+  {The final part of the notation for the function with three numerator parameters and two denominator parameters.}
+  {}{sec:mark}
+
+% Remaining rendered notation in sec:comparison
+\ReaderSymbol{sec:comparison}{\overline\Q}
+  {Algebraic closure of the rationals}{}
+  {The field over which the comparison isomorphisms can be taken.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{\Q_{>0}}
+  {Positive rational numbers}{}
+  {The range of the squared ratio $R$ after descent.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{E_{\beta_\pm}}
+  {Special elliptic models}{}
+  {The two specializations of the elliptic K3 family at the conjugate parameters.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{a_-^2}
+  {Square of the minus hypergeometric value}{}
+  {$F(\xi_-)^2$, appearing in the minus period normalization.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{a_+^2}
+  {Square of the plus hypergeometric value}{}
+  {$F(\xi_+)^2$, appearing in the plus period normalization.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{e^{2\pi\ii\tau}}
+  {Modular nome}{}
+  {The exponential with twice the exponent of the classical elliptic nome.}
+  {}{sec:comparison}
+\ReaderSymbol{sec:comparison}{e^{\pi\ii\tau}}
+  {Classical elliptic nome}{}
+  {The exponential used in the classical elliptic convention.}
+  {}{sec:comparison}
+
+% Remaining rendered notation in sec:local
+\ReaderSymbol{sec:local}{x}
+  {Target fibre coordinate}{}
+  {The first fibre coordinate in the target cubic, read in the current chart and pulled back to the source in the application.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{y}
+  {Target fibre coordinate}{}
+  {The second fibre coordinate in the target cubic, read in the current chart and pulled back to the source in the application.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{x^2}
+  {Square of the first target coordinate}{}
+  {The square of the first fibre coordinate.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{y^2}
+  {Square of the second target coordinate}{}
+  {The square of the second fibre coordinate.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{x_1}
+  {Rescaled first target coordinate}{}
+  {The variable satisfying $x=\kappa^2 x_1$ in the local estimate.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{y_1}
+  {Rescaled second target coordinate}{}
+  {The variable satisfying $y=\kappa^3 y_1$ in the local estimate.}
+  {}{sec:local}
+\ReaderSymbol{sec:local}{\beta_-}
+  {Minus family parameter}{}
+  {The parameter of the source model with value $-(463-182\sqrt6)/125000$.}
+  {}{sec:local}
+
+\ReaderUse{sec:comparison}{sec:mark}{\Omega}
+\ReaderUse{passage:source-chart}{sec:mark}{x}
+\ReaderUse{passage:source-chart}{sec:mark}{y}
+\ReaderUse{passage:source-chart}{sec:mark}{t}
+\ReaderUse{passage:source-chart}{sec:local}{\beta_-}
+\ReaderUse{passage:source-chart}{sec:local}{\tilde x}

@@ -1,5 +1,5 @@
 \appendix
-\section{How much precision is needed?}\label{sec:enclosure}
+\section{How much precision is needed?}\label{sec:enclosure}\ReaderPartOf{thm:d5}\ReaderFocus{lem:separation}\ReaderPlate{8}
 
 \begin{lemma}\label{lem:separation}\evidence{chamber-separation}
 The chamber integral and the elliptic target satisfy
@@ -7,7 +7,7 @@ The chamber integral and the elliptic target satisfy
         0.290<T<0.314,\qquad 0.299<T_*<0.300 .
 \]
 Consequently \(7<8(T/T_*)^2<9\).
-\end{lemma}
+\end{lemma}\ReaderPlate{8}
 
 \begin{proof}
 \emph{One variable.}
@@ -84,9 +84,9 @@ The entries have error below 3 in the indicated units.
 \end{array}
 \]
 Here are exact arithmetic instructions for checking the table and
-\(T_*\). Bracket each square root of a positive rational \(a/b\)
+\(T_*\). \ReaderScope{passage:rational-square-root}{Rational square-root input}Bracket each square root of a positive rational \(a/b\)
 by consecutive multiples of \(2^{-96}\), starting with numerator
-\(\lfloor\sqrt{\lfloor 2^{192}a/b\rfloor}\rfloor\).
+\(\lfloor\sqrt{\lfloor 2^{192}a/b\rfloor}\rfloor\).\ReaderScopeEnd{}
 Apply three simultaneous steps
 \((u,v)\mapsto((u+v)/2,\sqrt{uv})\)
 to the two inputs for each mean, rounding outwards. The mean lies
@@ -113,7 +113,7 @@ Finally,
 \]
 \end{proof}
 
-\paragraph{Arithmetic replay.}
+\paragraph{Arithmetic replay.}\label{par:replay}
 The accompanying \texttt{verification/E-replay.py} checks all fifteen
 intervals, the sums, the endpoint arithmetic and the target by integer
 and rational operations in CPython. The command \texttt{make verify}
