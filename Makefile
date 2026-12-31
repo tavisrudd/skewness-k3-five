@@ -4,7 +4,7 @@ SHELL := /bin/bash
 .PHONY: check update typeset render verify
 
 check update: verify
-	nix develop 'path:.#manuscript-pdf' --command $(MAKE) typeset render ACTION=$@
+	nix develop '.#manuscript-pdf' --command $(MAKE) typeset render ACTION=$@
 
 typeset:
 	@set -eu; tmp=$$(mktemp -d); trap 'rm -rf "$$tmp"' EXIT; \
